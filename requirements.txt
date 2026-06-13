@@ -1,0 +1,31 @@
+# Projet ML/DL — Prédiction du prix des voitures (MINGUEZ Satya)
+# Python >= 3.10 recommandé (testé sur 3.13).
+# Installation :  pip install -r requirements.txt
+
+# --- Données & calcul scientifique ---
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+
+# --- Machine Learning classique ---
+scikit-learn>=1.5
+joblib>=1.4
+
+# --- Visualisation ---
+matplotlib>=3.9
+seaborn>=0.13
+
+# --- Deep Learning (Keras 3 via TensorFlow) ---
+tensorflow>=2.18
+
+# --- Dashboard ---
+streamlit>=1.40
+
+# --- Notebook (exécution / reproductibilité) ---
+jupyter>=1.0
+nbclient>=0.10
+nbformat>=5.10
+ipykernel>=6.29
+
+# --- Tests (CI) ---
+pytest>=8.0

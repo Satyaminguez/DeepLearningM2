@@ -1,0 +1,48 @@
+# ===========================================================================
+#  CRITÈRE GO/NO-GO : le dataset NE DOIT PAS être versionné.
+#  Double garantie : (1) aucun .csv où que ce soit, (2) contenu de data/raw/
+#  ignoré sauf le placeholder .gitkeep.
+# ===========================================================================
+*.csv
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Artefacts de modèles entraînés (régénérés en exécutant le notebook)
+/models/*
+!/models/.gitkeep
+
+# Sorties / figures générées
+/reports/figures/*
+!/reports/figures/.gitkeep
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Scripts d'échafaudage (génération/exécution/test du notebook & app) ---
+_build_nb.py
+_exec_nb.py
+_smoke_app.py
+
+# --- IDE / OS / outils ---
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Tests / cache ---
+.pytest_cache/
+.coverage
+htmlcov/
