@@ -215,11 +215,11 @@ git log --oneline --decorate
 
 ## 9. CI/CD (bonus)
 
-[![CI](https://github.com/USER/REPO/actions/workflows/ci.yml/badge.svg)](../../actions)
+[![CI](https://github.com/Satyaminguez/DeepLearningM2/actions/workflows/ci.yml/badge.svg)](https://github.com/Satyaminguez/DeepLearningM2/actions)
 
 Le workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) exécute les
 **tests unitaires** (parsing/nettoyage) à chaque *push* / *pull request*, sur
 Python 3.11 et 3.12. Ces tests ne dépendent ni du dataset ni de TensorFlow :
 la CI est rapide et reproductible.
 
-> Remplacez `USER/REPO` dans le badge ci-dessus par votre dépôt GitHub.
+> Dépôt : <https://github.com/Satyaminguez/DeepLearningM2>
